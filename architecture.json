@@ -1,0 +1,77 @@
+{
+  "book_id": "medieval-european-naturalist-love-mortality",
+  "title": "The Stone in My Pocket",
+  "tagline": "In a world of mud and mortality, a man's life is defined by the violent beauty he witnesses and the impossible love he tries to hold.",
+  "target_words": 77574,
+  "actual_words": 77574,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Brutal Poetry of Nature",
+    "The Gravity of Human Longing",
+    "Mortality as Earth and Memory",
+    "The Sacred in the Secular"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Peregrine's Descent",
+      "words": 6464
+    },
+    {
+      "ch": 2,
+      "title": "The Alchemy of Oak Galls",
+      "words": 6464
+    },
+    {
+      "ch": 3,
+      "title": "A Secular Liturgy of Meat",
+      "words": 6464
+    },
+    {
+      "ch": 4,
+      "title": "The Grey, A Stammering Landscape",
+      "words": 6464
+    },
+    {
+      "ch": 5,
+      "title": "A Wound in the World",
+      "words": 6464
+    },
+    {
+      "ch": 6,
+      "title": "An Alley of Solidified Shadow",
+      "words": 6464
+    },
+    {
+      "ch": 7,
+      "title": "The Shore of Frozen Breath",
+      "words": 6464
+    },
+    {
+      "ch": 8,
+      "title": "The Corpse of Echoes",
+      "words": 6464
+    },
+    {
+      "ch": 9,
+      "title": "A Lament's Final Note",
+      "words": 6464
+    },
+    {
+      "ch": 10,
+      "title": "The Light That Absolves",
+      "words": 6464
+    },
+    {
+      "ch": 11,
+      "title": "A Staircase of Terrible Light",
+      "words": 6464
+    },
+    {
+      "ch": 12,
+      "title": "The Stone in My Pocket",
+      "words": 6464
+    }
+  ]
+}
